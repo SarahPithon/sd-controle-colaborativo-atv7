@@ -1,0 +1,24 @@
+{
+  "cabecalho": {
+    "horarioCriacao": "2025-08-28 21:50:19",
+    "titulo": "Relatório de vendas",
+    "descricao": "Relatório de vendas dos quiosques da cidade"
+  },
+  "relatorios": [
+,
+    {
+      "titulo": "Relatório enviado pelo 'Cliente1'",
+      "horarioInicio": "",
+      "horarioTermino": "22:00",
+      "quantidadeVendas": 200,
+      "valorVendas": 4500.00
+    },
+    {
+      "titulo": "Relatório enviado pelo 'Cliente2'",
+      "horarioInicio": "15:00",
+      "horarioTermino": "15:00",
+      "quantidadeVendas": 450,
+      "valorVendas": 9000.00
+    }
+  ]
+}
